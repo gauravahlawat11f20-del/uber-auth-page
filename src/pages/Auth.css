@@ -1,0 +1,297 @@
+.auth-container {
+  width: 300px;
+  height: 650px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+  background-color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+  
+}
+
+h2{
+  margin-right:40px;
+}
+
+/* Tabs */
+.auth-tabs {
+  display: flex;
+  width: 200px;
+  height: 50px;
+  background-color: #f1f1f1;
+  margin-left:50px;
+  margin-top:70px;
+}
+
+.auth-tab {
+  flex: 1;
+  text-align: center;
+  line-height: 50px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #333;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.auth-tab.active {
+  color: #007bff;
+  border-bottom: 2px solid #007bff;
+  background-color: #e7f0ff;
+}
+
+/* Form Container */
+.auth-forms {
+  position: relative;
+  width: 100%;
+  height: calc(100% - 50px);
+  padding: 20px;
+  bottom:0px;
+}
+
+/* Forms */
+.auth-form {
+  position: absolute;
+  top: 0;
+  left: 70;
+   
+  width: 100%;
+  display: none;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-form.show {
+  display: flex;
+}
+
+.auth-form h2 {
+  text-align: center;
+  color: #444;
+}
+
+.auth-form input {
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.auth-form button {
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left:10px
+}
+
+.auth-form button:hover {
+  background-color: #0056b3;
+}
+
+.KYU{
+    background-color: #e9ebeeff;
+    height:600px;
+    width:300px;
+    display:flex;
+    justify-content:start;
+    align-items:top;
+   box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+    font-family: 'Segoe UI', sans-serif;
+    border-radius:10px;
+   
+}
+
+.inp{
+  width:230px;
+}
+
+.inp2{
+  width:230px;
+  height:5px;
+  boder-radius:50px;
+}
+
+.button-x{
+  width:230px;
+  margin-bottom:20px;
+}
+
+//  dashboard for USER
+
+
+/* UberUserDashboard.css */
+
+.dashboard-daba {
+  width: 350px;
+  height: 650px;
+  border: 1px solid #ccc;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.real-dashboard{
+   height: 650px;
+  border: 1px solid #ccc;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width:335px;
+  position:relative;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  background-color: #000;
+}
+
+.uber-logo {
+  width: 80px;
+  height: auto;
+}
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+}
+
+.dashboard-body {
+  flex: 1;
+  padding: 15px;
+  background-color: #f9f9f9;
+}
+
+.dashboard-body h2 {
+  margin-bottom: 5px;
+}
+
+.destination-input {
+  width:90%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.action-buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.action-btn {
+  flex: 1;
+  margin: 0 5px;
+  padding: 10px;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.recent-trip {
+  margin-top: 30px;
+  background-color: #fff;
+  padding: 10px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.dashboard-footer {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+  background-color: #eee;
+  border-top: 1px solid #ccc;
+  position:absolute;
+  bottom:3px;
+ 
+  width:100%;
+}
+
+.dashboard-footer button {
+  background: none;
+  border: none;
+  font-size: 18px;
+}
+
+.wide-options {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.option-card {
+  display: flex;
+  align-items: center;
+  background-color: #f0f0f0;
+  padding: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.option-card:hover {
+  background-color: #e0e0e0;
+}
+
+.option-icon {
+  font-size: 20px;
+  margin-right: 12px;
+}
+
+.option-text {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.user-name {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0;
+  color:white;
+}
+
+.user-rating {
+  font-size: 14px;
+  color: white;
+  margin-top: 2px;
+}
+
+h5{
+  color:red;
+  margin-left:15px;
+}
+
+
