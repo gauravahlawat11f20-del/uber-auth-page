@@ -22,6 +22,11 @@ const UserLoginRegisterPart2 = () => {
   const registerTheUserNow = () =>{
    // here we will rend the data .. to our backend .. and our backend will register our entry with that data ...
 
+
+   // le karta hoon change make ... okkk 
+
+   // ab dekhte hian 
+
     fetch('http://localhost:5000/users/register', {
     method: 'POST',
     headers: {
